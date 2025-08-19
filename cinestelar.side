@@ -1,0 +1,777 @@
+{
+  "id": "f12e45f6-96bd-4475-8de0-58625707d317",
+  "version": "3.0",
+  "name": "CINESTRELAR",
+  "url": "http://www.google.com",
+  "urls": [
+    "http://www.google.com"
+  ],
+  "plugins": [],
+  "suites": [
+    {
+      "id": "da702697-9ae8-47ba-a340-bfdcb584c753",
+      "name": "New Suite",
+      "parallel": false,
+      "persistSession": false,
+      "tests": [
+        "c0e9bb9b-957d-4654-bc4f-4cf5a139321e"
+      ],
+      "timeout": 30000
+    }
+  ],
+  "tests": [
+    {
+      "id": "c0e9bb9b-957d-4654-bc4f-4cf5a139321e",
+      "name": "CT001- Cadastro usuário",
+      "commands": [
+        {
+          "command": "storeWindowHandle",
+          "id": "0000-0000-0000-0000",
+          "target": "root",
+          "value": ""
+        },
+        {
+          "id": "98b4e594-a66d-4cfc-84b4-971f2eed850a",
+          "command": "open",
+          "target": "http://127.0.0.1:5500/sitecine-estrelar-main/login.html",
+          "value": "",
+          "opensWindow": true,
+          "windowHandleName": "root"
+        },
+        {
+          "command": "click",
+          "target": "linkText=Não tem uma conta? Criar conta.",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "736ddf9d-4ce3-41d5-93c4-6df467bdf818",
+          "targets": [
+            [
+              "linkText=Não tem uma conta? Criar conta.",
+              "linkText"
+            ],
+            [
+              "css=.subtit-white2",
+              "css:finder"
+            ],
+            [
+              "xpath=(//a[contains(text(),'Não tem uma conta? Criar conta.')])[1]",
+              "xpath:link"
+            ],
+            [
+              "xpath=(//form[@id='formlgn']/a)[1]",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=(//a[contains(@href, 'cadastro.html')])[1]",
+              "xpath:href"
+            ],
+            [
+              "xpath=//a[contains(.,'Não tem uma conta? Criar conta.')]",
+              "xpath:innerText"
+            ]
+          ]
+        },
+        {
+          "command": "click",
+          "target": "id=nome",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "8e96f1e2-3b3b-4ee7-bf6b-7b7c1f85f633",
+          "targets": [
+            [
+              "id=nome",
+              "id"
+            ],
+            [
+              "name=nome",
+              "name"
+            ],
+            [
+              "css=#nome",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='nome'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='formcadastro']/div/div[2]/input)[1]",
+              "xpath:idRelative"
+            ]
+          ]
+        },
+        {
+          "command": "type",
+          "target": "id=nome",
+          "value": "José Pedro",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "59780571-c7e6-4e61-86b7-ffdef2c0784d",
+          "targets": [
+            [
+              "id=nome",
+              "id"
+            ],
+            [
+              "name=nome",
+              "name"
+            ],
+            [
+              "css=#nome",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='nome'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='formcadastro']/div/div[2]/input)[1]",
+              "xpath:idRelative"
+            ]
+          ]
+        },
+        {
+          "command": "click",
+          "target": "name=cpf",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "738bc70c-580f-4eac-a524-acd47b952be1",
+          "targets": [
+            [
+              "name=cpf",
+              "name"
+            ],
+            [
+              "css=.row:nth-child(2) .form-control",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@name='cpf'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='formcadastro']/div[2]/div[2]/input)[1]",
+              "xpath:idRelative"
+            ]
+          ]
+        },
+        {
+          "command": "type",
+          "target": "name=cpf",
+          "value": "1234567890",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "0878580b-0c68-4b89-867b-4b58827b8089",
+          "targets": [
+            [
+              "name=cpf",
+              "name"
+            ],
+            [
+              "css=.row:nth-child(2) .form-control",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@name='cpf'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='formcadastro']/div[2]/div[2]/input)[1]",
+              "xpath:idRelative"
+            ]
+          ]
+        },
+        {
+          "command": "click",
+          "target": "name=data_nascimento",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "010d3f15-41f9-44cc-ba9e-305d79c91947",
+          "targets": [
+            [
+              "name=data_nascimento",
+              "name"
+            ],
+            [
+              "css=.row:nth-child(3) .form-control",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@name='data_nascimento'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='formcadastro']/div[3]/div[2]/input)[1]",
+              "xpath:idRelative"
+            ]
+          ]
+        },
+        {
+          "command": "type",
+          "target": "name=data_nascimento",
+          "value": "0002-05-23",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "fe45ffd2-c4c5-483b-b311-5df62fd92db5",
+          "targets": [
+            [
+              "name=data_nascimento",
+              "name"
+            ],
+            [
+              "css=.row:nth-child(3) .form-control",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@name='data_nascimento'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='formcadastro']/div[3]/div[2]/input)[1]",
+              "xpath:idRelative"
+            ]
+          ]
+        },
+        {
+          "command": "type",
+          "target": "name=data_nascimento",
+          "value": "0020-05-23",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "490545bb-5119-454e-8745-e2219ca3edb9",
+          "targets": [
+            [
+              "name=data_nascimento",
+              "name"
+            ],
+            [
+              "css=.row:nth-child(3) .form-control",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@name='data_nascimento'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='formcadastro']/div[3]/div[2]/input)[1]",
+              "xpath:idRelative"
+            ]
+          ]
+        },
+        {
+          "command": "type",
+          "target": "name=data_nascimento",
+          "value": "0200-05-23",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "79c295e9-280c-420a-94ec-445cafab2252",
+          "targets": [
+            [
+              "name=data_nascimento",
+              "name"
+            ],
+            [
+              "css=.row:nth-child(3) .form-control",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@name='data_nascimento'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='formcadastro']/div[3]/div[2]/input)[1]",
+              "xpath:idRelative"
+            ]
+          ]
+        },
+        {
+          "command": "type",
+          "target": "name=data_nascimento",
+          "value": "2000-05-23",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "6401b880-94b2-4467-9e90-9d584373c319",
+          "targets": [
+            [
+              "name=data_nascimento",
+              "name"
+            ],
+            [
+              "css=.row:nth-child(3) .form-control",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@name='data_nascimento'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='formcadastro']/div[3]/div[2]/input)[1]",
+              "xpath:idRelative"
+            ]
+          ]
+        },
+        {
+          "command": "click",
+          "target": "name=email",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "4a25cd83-7556-403f-aba5-855bf4ed1a0c",
+          "targets": [
+            [
+              "name=email",
+              "name"
+            ],
+            [
+              "css=.row:nth-child(5) .form-control",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@name='email'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='formcadastro']/div[4]/div[2]/input)[1]",
+              "xpath:idRelative"
+            ]
+          ]
+        },
+        {
+          "command": "type",
+          "target": "name=email",
+          "value": "sep@gmail.com",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "45ba3282-2be3-4f26-acf3-401cb87f44ef",
+          "targets": [
+            [
+              "name=email",
+              "name"
+            ],
+            [
+              "css=.row:nth-child(5) .form-control",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@name='email'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='formcadastro']/div[4]/div[2]/input)[1]",
+              "xpath:idRelative"
+            ]
+          ]
+        },
+        {
+          "command": "click",
+          "target": "name=cidade",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "96657f24-5811-4f36-a8a8-4dac2f911ef3",
+          "targets": [
+            [
+              "name=cidade",
+              "name"
+            ],
+            [
+              "css=.form-select",
+              "css:finder"
+            ],
+            [
+              "xpath=(//select[@name='cidade'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='formcadastro']/div[5]/div[2]/select)[1]",
+              "xpath:idRelative"
+            ]
+          ]
+        },
+        {
+          "command": "select",
+          "target": "name=cidade",
+          "value": "label=Birigui",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "c4bad534-461f-45f0-b35c-e9d584c1728d",
+          "targets": [
+            [
+              "name=cidade",
+              "name"
+            ],
+            [
+              "css=.form-select",
+              "css:finder"
+            ],
+            [
+              "xpath=(//select[@name='cidade'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='formcadastro']/div[5]/div[2]/select)[1]",
+              "xpath:idRelative"
+            ]
+          ]
+        },
+        {
+          "command": "click",
+          "target": "css=.row:nth-child(9) .form-control",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "00ec29b7-8163-43ff-a066-3e497531e5b5",
+          "targets": [
+            [
+              "css=.row:nth-child(9) .form-control",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@type='text'])[3]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='formcadastro']/div[6]/div[2]/input)[1]",
+              "xpath:idRelative"
+            ]
+          ]
+        },
+        {
+          "command": "type",
+          "target": "css=.row:nth-child(9) .form-control",
+          "value": "Arthur123@",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "cf165464-9135-4f9d-9ff1-e3144260c1a4",
+          "targets": [
+            [
+              "css=.row:nth-child(9) .form-control",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@type='text'])[3]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='formcadastro']/div[6]/div[2]/input)[1]",
+              "xpath:idRelative"
+            ]
+          ]
+        },
+        {
+          "command": "click",
+          "target": "id=password",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "24dabdb4-01ec-46a3-a138-0f08eba038fc",
+          "targets": [
+            [
+              "id=password",
+              "id"
+            ],
+            [
+              "name=senha",
+              "name"
+            ],
+            [
+              "css=#password",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='password'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='formcadastro']/div[7]/div[2]/input)[1]",
+              "xpath:idRelative"
+            ]
+          ]
+        },
+        {
+          "command": "type",
+          "target": "id=password",
+          "value": "Arthur123@",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "b0ef239f-6035-4669-9770-aff7241cf237",
+          "targets": [
+            [
+              "id=password",
+              "id"
+            ],
+            [
+              "name=senha",
+              "name"
+            ],
+            [
+              "css=#password",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='password'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='formcadastro']/div[7]/div[2]/input)[1]",
+              "xpath:idRelative"
+            ]
+          ]
+        },
+        {
+          "command": "click",
+          "target": "id=btncc",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "160ea2e1-b83a-4a46-ab3b-94262a0cdb40",
+          "targets": [
+            [
+              "id=btncc",
+              "id"
+            ],
+            [
+              "css=#btncc",
+              "css:finder"
+            ],
+            [
+              "xpath=(//button[@id='btncc'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='formcadastro']/button)[1]",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//button[contains(.,'CRIAR CONTA')]",
+              "xpath:innerText"
+            ]
+          ]
+        },
+        {
+          "command": "click",
+          "target": "css=.swal2-confirm",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "21753178-4461-489d-bd41-931d85f99505",
+          "targets": [
+            [
+              "css=.swal2-confirm",
+              "css:finder"
+            ],
+            [
+              "xpath=(//button[@type='button' and text()='OK'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=//button[contains(.,'OK')]",
+              "xpath:innerText"
+            ]
+          ]
+        },
+        {
+          "command": "click",
+          "target": "name=email",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "6347fb14-d35e-4db8-96c0-c5765f15dc12",
+          "targets": [
+            [
+              "name=email",
+              "name"
+            ],
+            [
+              "css=.mt-2 > .col-md-8 > .form-control",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@name='email'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='formlgn']/div/div[2]/input)[1]",
+              "xpath:idRelative"
+            ]
+          ]
+        },
+        {
+          "command": "type",
+          "target": "name=email",
+          "value": "sep@gmail.com",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "79b05f85-1957-4437-8741-74ce3f41d5fa",
+          "targets": [
+            [
+              "name=email",
+              "name"
+            ],
+            [
+              "css=.mt-2 > .col-md-8 > .form-control",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@name='email'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='formlgn']/div/div[2]/input)[1]",
+              "xpath:idRelative"
+            ]
+          ]
+        },
+        {
+          "command": "click",
+          "target": "id=password",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "1f1c9a44-cb55-4d90-8dbb-d775f33fc1f2",
+          "targets": [
+            [
+              "id=password",
+              "id"
+            ],
+            [
+              "name=senha",
+              "name"
+            ],
+            [
+              "css=#password",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='password'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='formlgn']/div[2]/div[2]/input)[1]",
+              "xpath:idRelative"
+            ]
+          ]
+        },
+        {
+          "command": "type",
+          "target": "id=password",
+          "value": "Arthur123@",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "fd3749d8-8119-4d99-ab24-3e7b964987ff",
+          "targets": [
+            [
+              "id=password",
+              "id"
+            ],
+            [
+              "name=senha",
+              "name"
+            ],
+            [
+              "css=#password",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='password'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='formlgn']/div[2]/div[2]/input)[1]",
+              "xpath:idRelative"
+            ]
+          ]
+        },
+        {
+          "command": "click",
+          "target": "id=btncc",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "b34ddeee-12cc-48d1-a43d-a54d95c9e860",
+          "targets": [
+            [
+              "id=btncc",
+              "id"
+            ],
+            [
+              "css=#btncc",
+              "css:finder"
+            ],
+            [
+              "xpath=(//button[@id='btncc'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='formlgn']/button)[1]",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//button[contains(.,'ENTRAR')]",
+              "xpath:innerText"
+            ]
+          ]
+        },
+        {
+          "command": "click",
+          "target": "css=.swal2-confirm",
+          "value": "",
+          "insertBeforeLastCommand": false,
+          "frameLocation": "root",
+          "winHandleId": "root",
+          "id": "3cc94a95-20d3-4d05-b287-045619e617c3",
+          "targets": [
+            [
+              "css=.swal2-confirm",
+              "css:finder"
+            ],
+            [
+              "xpath=(//button[@type='button' and text()='OK'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=//button[contains(.,'OK')]",
+              "xpath:innerText"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "snapshot": {
+    "dependencies": {},
+    "tests": [],
+    "jest": {
+      "extraGlobals": []
+    }
+  }
+}
